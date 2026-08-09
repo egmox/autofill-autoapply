@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>AI Autofill</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      margin: 16px;
+      min-width: 280px;
+    }
+    label {
+      display: block;
+      margin-bottom: 8px;
+      font-weight: bold;
+    }
+    input[type="text"], input[type="password"] {
+      width: 100%;
+      padding: 8px;
+      margin-bottom: 12px;
+      box-sizing: border-box;
+    }
+    .row {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      margin-bottom: 12px;
+    }
+    .buttons {
+      display: flex;
+      gap: 8px;
+      flex-wrap: wrap;
+    }
+    button {
+      padding: 10px 14px;
+      border: none;
+      border-radius: 4px;
+      cursor: pointer;
+      background-color: #1a73e8;
+      color: #fff;
+      font-size: 14px;
+    }
+    button.secondary {
+      background-color: #6c757d;
+    }
+  </style>
+</head>
+<body>
+  <h1>AI Autofill</h1>
+  <form id="settings-form">
+    <label for="apiKey">Anthropic API Key</label>
+    <input id="apiKey" name="apiKey" type="password" placeholder="Enter API key" autocomplete="off" />
+
+    <div class="row">
+      <label for="autofillEnabled">Autofill enabled</label>
+      <input id="autofillEnabled" name="autofillEnabled" type="checkbox" checked />
+    </div>
+
+    <div class="buttons">
+      <button type="button" id="saveSettings">Save Settings</button>
+      <button type="button" id="scanFill">Scan & Fill This Page</button>
+    </div>
+  </form>
+
+  <script src="popup.js"></script>
+</body>
+</html>
